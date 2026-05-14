@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Privacy Policy for Dual App Web Scan, Multiple Chats & Accounts mobile application."
+    />
+    <title>Privacy Policy – Dual App Web Scan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --bg: #000000;
+        --surface: #0d0d0d;
+        --card: #111111;
+        --border: #1e1e1e;
+        --accent: #ffffff;
+        --muted: #666666;
+        --text: #d4d4d4;
+        --heading: #ffffff;
+        --tag-bg: #181818;
+        --radius: 10px;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+        line-height: 1.75;
+        min-height: 100vh;
+      }
+
+      /* ── TOP NAV ── */
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(0, 0, 0, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 56px;
+      }
+      .nav-logo {
+        font-family: "DM Mono", monospace;
+        font-size: 12px;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .nav-links {
+        display: flex;
+        gap: 6px;
+      }
+      .nav-links a {
+        display: inline-block;
+        padding: 5px 14px;
+        border-radius: 50px;
+        font-size: 13px;
+        font-weight: 500;
+        text-decoration: none;
+        transition:
+          background 0.18s,
+          color 0.18s;
+      }
+      .nav-links a.active {
+        background: var(--accent);
+        color: #000;
+      }
+      .nav-links a:not(.active) {
+        color: var(--muted);
+        border: 1px solid var(--border);
+      }
+      .nav-links a:not(.active):hover {
+        color: var(--accent);
+        border-color: #333;
+      }
+
+      /* ── HERO ── */
+      header {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 48px 20px 44px;
+        text-align: center;
+      }
+      .doc-badge {
+        display: inline-block;
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+        border: 1px solid var(--border);
+        padding: 4px 12px;
+        border-radius: 50px;
+        margin-bottom: 20px;
+      }
+      header h1 {
+        font-size: clamp(22px, 6vw, 34px);
+        font-weight: 600;
+        color: var(--heading);
+        letter-spacing: -0.02em;
+        line-height: 1.25;
+      }
+      header h1 span {
+        color: var(--muted);
+        font-weight: 300;
+      }
+      .meta-row {
+        margin-top: 18px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+      .meta-tag {
+        font-size: 12px;
+        background: var(--tag-bg);
+        border: 1px solid var(--border);
+        border-radius: 50px;
+        padding: 4px 14px;
+        color: var(--muted);
+      }
+      .meta-tag strong {
+        color: var(--text);
+        font-weight: 500;
+      }
+
+      /* ── LAYOUT ── */
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 16px 60px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      /* ── CARD ── */
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px 24px;
+      }
+      .card-num {
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        color: var(--muted);
+        letter-spacing: 0.1em;
+        margin-bottom: 10px;
+      }
+      .card h2 {
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--heading);
+        margin-bottom: 12px;
+        letter-spacing: -0.01em;
+      }
+      .card p {
+        color: var(--text);
+        margin-bottom: 10px;
+      }
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul.legal-list {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      ul.legal-list li {
+        padding-left: 18px;
+        position: relative;
+        color: var(--text);
+      }
+      ul.legal-list li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--muted);
+      }
+
+      /* ── DATA TABLE ── */
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 14px;
+        font-size: 13px;
+      }
+      .data-table th {
+        text-align: left;
+        padding: 10px 14px;
+        font-family: "DM Mono", monospace;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        border-bottom: 1px solid var(--border);
+      }
+      .data-table td {
+        padding: 11px 14px;
+        color: var(--text);
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+      .data-table tr:last-child td {
+        border-bottom: none;
+      }
+      .data-table td:first-child {
+        color: var(--heading);
+        font-weight: 500;
+        width: 38%;
+      }
+
+      /* ── CONTACT CARD ── */
+      .contact-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px 24px;
+      }
+      .contact-card h2 {
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--heading);
+        margin-bottom: 14px;
+      }
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .contact-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+      .contact-label {
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        color: var(--muted);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        min-width: 80px;
+        padding-top: 2px;
+      }
+      .contact-value {
+        color: var(--text);
+        font-size: 14px;
+      }
+      .contact-value a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .contact-value a:hover {
+        text-decoration: underline;
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 28px 20px;
+        text-align: center;
+      }
+      .footer-links {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+      }
+      .footer-links a {
+        font-size: 13px;
+        color: var(--muted);
+        text-decoration: none;
+        padding: 4px 12px;
+        border: 1px solid var(--border);
+        border-radius: 50px;
+        transition:
+          color 0.18s,
+          border-color 0.18s;
+      }
+      .footer-links a:hover {
+        color: var(--accent);
+        border-color: #333;
+      }
+      .footer-copy {
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        color: var(--muted);
+        letter-spacing: 0.04em;
+      }
+
+      @media (max-width: 480px) {
+        nav {
+          padding: 0 14px;
+        }
+        .nav-logo {
+          font-size: 10px;
+        }
+        .card,
+        .contact-card {
+          padding: 22px 16px;
+        }
+        header {
+          padding: 36px 16px 32px;
+        }
+        .data-table th,
+        .data-table td {
+          padding: 9px 10px;
+        }
+        .data-table td:first-child {
+          width: 42%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <header>
+      <div class="doc-badge">Legal Document</div>
+      <h1>Privacy <span>Policy</span></h1>
+      <div class="meta-row">
+        <span class="meta-tag"
+          >App:
+          <strong
+            >Dual App Web Scan, Multiple Chats &amp; Accounts</strong
+          ></span
+        >
+        <span class="meta-tag"
+          >Effective: <strong>May 16, 2026</strong></span
+        >
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- 1. Introduction -->
+      <div class="card">
+        <div class="card-num">01 / INTRODUCTION</div>
+        <h2>Introduction</h2>
+        <p>
+          This Privacy Policy describes ("we," "us," or "our") collects, uses,
+          and protects information in connection with your use of
+          <strong>Dual App Web Scan, Multiple Chats &amp; Accounts</strong> (the
+          "App").
+        </p>
+        <p>
+          We are committed to protecting your privacy. This policy applies to
+          all users of the App and covers data collected through the App on
+          Android and iOS platforms. By using the App, you consent to the
+          practices described in this Privacy Policy.
+        </p>
+      </div>
+
+      <!-- 2. Information We Collect -->
+      <div class="card">
+        <div class="card-num">02 / INFORMATION WE COLLECT</div>
+        <h2>Information We Collect</h2>
+        <p>
+          We collect only the minimum data necessary to operate the App. Below
+          is a summary of what may be collected:
+        </p>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Device Information</td>
+              <td>
+                Device model, OS version, app version — used for diagnostics.
+              </td>
+            </tr>
+            <tr>
+              <td>Usage Analytics</td>
+              <td>
+                Anonymous, aggregated data on feature usage to improve the App.
+              </td>
+            </tr>
+            <tr>
+              <td>Crash Reports</td>
+              <td>
+                Automatic error logs sent to help us fix bugs and improve
+                stability.
+              </td>
+            </tr>
+            <tr>
+              <td>Local Preferences</td>
+              <td>
+                Your App settings stored only on your device; never transmitted.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="margin-top: 14px">
+          We do <strong>not</strong> collect your chat messages, account
+          passwords, contacts, or any personally identifiable information from
+          third-party platforms accessed through the App.
+        </p>
+      </div>
+
+      <!-- 3. Acceptance -->
+      <div class="card">
+        <div class="card-num">03 / ACCEPTANCE</div>
+        <h2>Acceptance of This Policy</h2>
+        <p>
+          By installing or using the App, you acknowledge that you have read and
+          understood this Privacy Policy and consent to the collection and use
+          of information as described herein. If you disagree with any part of
+          this policy, please discontinue use of the App immediately and
+          uninstall it from your device.
+        </p>
+      </div>
+
+      <!-- 4. User Responsibilities -->
+      <div class="card">
+        <div class="card-num">04 / USER RESPONSIBILITIES</div>
+        <h2>User Responsibilities</h2>
+        <p>As a user, you are responsible for:</p>
+        <ul class="legal-list">
+          <li>
+            Ensuring the accounts you manage comply with each respective
+            platform's own privacy and data policies.
+          </li>
+          <li>
+            Not using the App to process or store personal data of others
+            without appropriate consent.
+          </li>
+          <li>
+            Keeping your device and App updated to benefit from the latest
+            security patches.
+          </li>
+          <li>
+            Reviewing and accepting the privacy policies of any third-party
+            platforms you access through the App.
+          </li>
+        </ul>
+      </div>
+
+      <!-- 5. Permissions -->
+      <div class="card">
+        <div class="card-num">05 / PERMISSIONS USAGE</div>
+        <h2>Permissions Usage</h2>
+        <p>
+          The App requests only the permissions necessary for its stated
+          features. Here is how each permission is used:
+        </p>
+        <ul class="legal-list">
+          <li>
+            <strong>Camera:</strong> Solely for scanning QR codes ( Web login,
+            QR reader tool). We do not capture or store camera images.
+          </li>
+          <li>
+            <strong>Storage / Media Access:</strong> To read backup files from
+            your device for the backup chat viewer. Files are processed locally
+            and never uploaded.
+          </li>
+          <li>
+            <strong>Internet Access:</strong> To load third-party messaging
+            platforms in isolated web views.
+          </li>
+          <li>
+            <strong>Vibration:</strong> For optional haptic feedback on certain
+            interactions.
+          </li>
+        </ul>
+        <p>
+          You can manage all permissions at any time in your device's Settings
+          menu.
+        </p>
+      </div>
+
+      <!-- 6. How Data Is Used -->
+      <div class="card">
+        <div class="card-num">06 / HOW DATA IS USED</div>
+        <h2>How User Data Is Used</h2>
+        <p>The limited data we collect is used exclusively for:</p>
+        <ul class="legal-list">
+          <li>Operating and maintaining the App's core functionality.</li>
+          <li>Diagnosing crashes and resolving technical issues.</li>
+          <li>
+            Analyzing aggregated, anonymized usage patterns to prioritize
+            feature improvements.
+          </li>
+          <li>
+            Sending critical service communications (e.g., policy updates,
+            security notices) where required.
+          </li>
+        </ul>
+        <p>
+          We do not use your data for targeted advertising, profiling, or sale
+          to third parties.
+        </p>
+      </div>
+
+      <!-- 7. Third-Party Services -->
+      <div class="card">
+        <div class="card-num">07 / THIRD-PARTY SERVICES</div>
+        <h2>Third-Party Services</h2>
+        <p>
+          The App integrates or connects with the following categories of
+          third-party services:
+        </p>
+        <ul class="legal-list">
+          <li>
+            <strong>Social &amp; Messaging Platforms:</strong>
+            Third-party social and messaging services may be accessed through
+            their web interfaces in an isolated browser view. Their respective
+            privacy policies apply.
+          </li>
+          <li>
+            <strong>Analytics SDK:</strong> We may use a privacy-compliant
+            analytics provider (e.g., Firebase) to collect anonymous usage
+            statistics. No personally identifiable information is shared.
+          </li>
+          <li>
+            <strong>Crash Reporting:</strong> Automated crash reports may be
+            sent to a third-party crash analytics service to improve App
+            stability.
+          </li>
+        </ul>
+        <p>
+          We are not responsible for the data practices of any third-party
+          service. We encourage you to review the privacy policies of all
+          platforms you use.
+        </p>
+      </div>
+
+      <!-- 8. Cookies & Analytics -->
+      <div class="card">
+        <div class="card-num">08 / COOKIES &amp; ANALYTICS</div>
+        <h2>Cookies &amp; Analytics</h2>
+        <p>
+          Within the App's embedded web views, third-party platforms (such as
+          Web) may store cookies or session tokens in your device's local
+          storage to maintain your login sessions. These cookies:
+        </p>
+        <ul class="legal-list">
+          <li>
+            Are created and controlled by the respective third-party platform.
+          </li>
+          <li>Are not accessible to us.</li>
+          <li>
+            Are cleared when you clear the App's data or log out of the session.
+          </li>
+        </ul>
+        <p>
+          Our own analytics, if any, use anonymized identifiers only and do not
+          link usage data back to individual users.
+        </p>
+      </div>
+
+      <!-- 9. Data Collection -->
+      <div class="card">
+        <div class="card-num">09 / DATA COLLECTION DETAILS</div>
+        <h2>Data Collection</h2>
+        <p>To be explicit about what we do <strong>not</strong> collect:</p>
+        <ul class="legal-list">
+          <li>
+            We do not collect your name, phone number, email address, or payment
+            information.
+          </li>
+          <li>
+            We do not read, store, or transmit your personal messages from any
+            third-party social or messaging platforms.
+          </li>
+          <li>We do not access your contacts list.</li>
+          <li>
+            We do not capture screenshots or recordings of your screen without
+            your explicit action.
+          </li>
+          <li>We do not track your precise GPS location.</li>
+        </ul>
+      </div>
+
+      <!-- 10. Security -->
+      <div class="card">
+        <div class="card-num">10 / SECURITY</div>
+        <h2>Security</h2>
+        <p>
+          We take reasonable and appropriate technical and organizational
+          measures to protect any data associated with the App, including:
+        </p>
+        <ul class="legal-list">
+          <li>
+            Encrypted connections (HTTPS/TLS) for all network communications
+            involving App infrastructure.
+          </li>
+          <li>
+            Isolated web views per account session to prevent cross-account data
+            leakage.
+          </li>
+          <li>Regular security reviews of our App code and infrastructure.</li>
+        </ul>
+        <p>
+          No system is completely secure. We cannot guarantee absolute security
+          and are not responsible for breaches resulting from user negligence or
+          third-party platform vulnerabilities.
+        </p>
+      </div>
+
+      <!-- 11. Disclaimer -->
+      <div class="card">
+        <div class="card-num">11 / DISCLAIMER</div>
+        <h2>Disclaimer</h2>
+        <p>
+          This App is an independent utility and is
+          <strong
+            >not affiliated with, endorsed by, or officially connected
+            to</strong
+          >
+          Social & Messaging Platforms and other services may be accessed
+          through their web interfaces in an isolated browser view. Their
+          respective privacy policies and terms apply.
+        </p>
+        <p>
+          We make no representations or warranties that the App will comply with
+          the terms of any third-party platform. Users are solely responsible
+          for ensuring their own compliance with such terms.
+        </p>
+      </div>
+
+      <!-- 12. Limitation of Liability -->
+      <div class="card">
+        <div class="card-num">12 / LIMITATION OF LIABILITY</div>
+        <h2>Limitation of Liability</h2>
+        <p>
+          To the fullest extent permitted by applicable law,shall not be held
+          liable for:
+        </p>
+        <ul class="legal-list">
+          <li>Any unauthorized access to data stored on your device.</li>
+          <li>
+            Loss or corruption of backup files accessed through the App's chat
+            viewer.
+          </li>
+          <li>
+            Account restrictions, bans, or suspensions imposed by third-party
+            platforms.
+          </li>
+          <li>
+            Any data breach originating from a third-party platform's own
+            infrastructure.
+          </li>
+          <li>
+            Any loss of data resulting from App uninstallation or device reset.
+          </li>
+        </ul>
+      </div>
+
+      <!-- 13. Children's Privacy -->
+      <div class="card">
+        <div class="card-num">13 / CHILDREN'S PRIVACY</div>
+        <h2>Children's Privacy</h2>
+        <p>
+          Our App is not intended for use by children under the age of 13. We do
+          not knowingly collect personal information from children under 13. In
+          regions where the age of digital consent is higher (e.g., 16 in
+          certain EU countries), we do not knowingly collect data from users
+          below that threshold.
+        </p>
+        <p>
+          If you believe a child has provided personal information through the
+          App, please contact us at <strong>khokhariyavimala@gmail.com</strong>.
+          Upon verification, we will take prompt steps to delete such
+          information from our records.
+        </p>
+      </div>
+
+      <!-- 14. Changes -->
+      <div class="card">
+        <div class="card-num">14 / CHANGES TO THIS POLICY</div>
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes
+          in our practices, technology, legal requirements, or other factors.
+          When we do:
+        </p>
+        <ul class="legal-list">
+          <li>The "Effective Date" at the top of this page will be updated.</li>
+          <li>
+            An in-app notification may be displayed to alert you to significant
+            changes.
+          </li>
+          <li>
+            The updated policy will be accessible within the App and, where
+            applicable, on our website.
+          </li>
+        </ul>
+        <p>
+          We encourage you to review this Privacy Policy periodically. Continued
+          use of the App after updates are posted constitutes your acceptance of
+          the revised policy.
+        </p>
+      </div>
+
+      <!-- 15. Contact -->
+      <div class="contact-card">
+        <h2>Contact Information</h2>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value"
+            ><a href="mailto:[Contact Email]"
+              >khokhariyavimala@gmail.com</a
+            ></span
+          >
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Effective</span>
+          <span class="contact-value">May 16, 2026</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p class="footer-copy">
+        © 2026 Dual App Web Scan, Multiple Chats &amp; Accounts. All rights
+        reserved.
+      </p>
+    </footer>
+  </body>
+</html>
